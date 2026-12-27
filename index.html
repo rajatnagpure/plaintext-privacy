@@ -23,13 +23,17 @@ p,ul{margin:0 0 14px}.meta{color:var(--dim);font-size:15px}li{margin-bottom:6px}
 <p>Plaintext reads the list of apps installed on your phone so it can show them, search them and decide which to block. Your settings, such as your home list, names, theme and blocked apps, are kept in the app's private storage. We never receive any of it.</p>
 <p>If Android backup is on for your phone, Android may include these settings in your own Google backup. That is between you and Google, and you can turn it off in Android's settings.</p>
 
-<h2>Accessibility service</h2>
+<h2>Accessibility service: apps</h2>
 <p>This is optional, and Plaintext explains it and asks before you turn it on. It uses Android's AccessibilityService API for two things:</p>
 <ul>
 <li>To see the name of the app that has just opened. If you blocked that app, a block screen covers it.</li>
 <li>To lock the phone or show your notifications when you make a gesture you chose.</li>
 </ul>
 <p>The app's name is used at that moment only. It isn't saved or shared. The service is set up so that it can't read what is on your screen or what you type.</p>
+
+<h2>Accessibility service: websites</h2>
+<p>From version 1.2. This is a separate, optional switch, and Plaintext asks before you turn it on. It reads the web address shown in your browser's address bar. If the address is a blocked website, Plaintext goes back a page and covers it with a block screen.</p>
+<p>Android tells this service about browsers only. In them it looks at the address bar and nothing else on the page, and it skips the address bar while you type. The address is checked on your phone at that moment. It isn't saved or shared.</p>
 
 <h2>Notification access</h2>
 <p>This is optional. It lets Plaintext clear notifications from apps you blocked, and pause what they are playing. It checks which app sent a notification. It doesn't read, save or share what the notification says.</p>
